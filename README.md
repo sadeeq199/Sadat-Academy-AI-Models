@@ -70,8 +70,8 @@ flowchart LR
 
 ### 1. Clone the repository & create a virtual environment
 ```bash
-git clone <YOUR_REPO_URL>
-cd <YOUR_REPO_NAME>
+git clone https://github.com/sadeeq199/Sadat-Academy-AI-Models.git
+cd Sadat-Academy-AI-Models
 python -m venv venv
 # Windows:
 venv\Scripts\activate

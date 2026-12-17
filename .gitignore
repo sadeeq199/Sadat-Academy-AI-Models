@@ -1,0 +1,25 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Large local model weights (>100MB GitHub limit; Qwen 2.5 downloads automatically from HF Hub)
+final_arabart_summarizer/
+*.safetensors
+*.bin
+
+# Security & secrets
+*.pem
+*.key
+.env
+
+# Packaging & temporary build folders
+*.zip
+hf_space_deploy/
+server.log
+*.log
+.DS_Store
+Thumbs.db
